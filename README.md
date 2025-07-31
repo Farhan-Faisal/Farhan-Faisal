@@ -63,27 +63,27 @@ _Toronto, ON, Canada_
 
 ## 🌐 Web Development Projects
 
-### **[GOGO](https://github.com/Farhan-Faisal/GOGO_MERN.git) | MongoDB, Express, ReactJS, NodeJS** (_May 2023 - Aug 2023_)
+- ### **[GOGO](https://github.com/Farhan-Faisal/GOGO_MERN.git) | MongoDB, Express, ReactJS, NodeJS** (_May 2023 - Aug 2023_)
 
-### **PM2.5 Dashboard | ReactJS, Express, SQLite, NodeJS, GCP** (_Jul 2024 – Aug 2024_)
+- ### **PM2.5 Dashboard | ReactJS, Express, SQLite, NodeJS, GCP** (_Jul 2024 – Aug 2024_)
 
-### **[SOFOS](https://github.com/Farhan-Faisal/five_guys-la-2024.git) | Python, NodeJS, NextJS** (_Nov 2024 - Dec 2024_)
+- ### **[SOFOS](https://github.com/Farhan-Faisal/five_guys-la-2024.git) | Python, NodeJS, NextJS** (_Nov 2024 - Dec 2024_)
 
 
 ---
 ## 💡 Data Science Projects
 
-### **Wine Quality Classifier** (_Nov 2024 - Dec 2024_)
+- ### **Wine Quality Classifier** (_Nov 2024 - Dec 2024_)
 
-### **[NYC Airbnb Regression Project]()** (_Dec 2024 - Jan 2025_)
+- ### **[NYC Airbnb Regression Project]()** (_Dec 2024 - Jan 2025_)
 
-### **Jane Street Kaggle Competition** (_Nov 2024 - Dec 2024_)
+- ### **Jane Street Kaggle Competition** (_Nov 2024 - Dec 2024_)
 
 ---
 
 ## 💡 Mobile Dev Projects
 
-### **[MEDLIFE App](https://github.com/Farhan-Faisal/MEDLIFE_APP.git) | Swift, Firebase** (_Dec 2022 - Apr 2023_)
+- ### **[MEDLIFE App](https://github.com/Farhan-Faisal/MEDLIFE_APP.git) | Swift, Firebase** (_Dec 2022 - Apr 2023_)
 
 
 ## 📫 How to Reach Me
