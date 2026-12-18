@@ -1,7 +1,7 @@
 # Hi there 👋 I'm Farhan!
 
 ## 👨‍💻 About Me
-I'm a PhD student in Neuroscience at the **[University of British Columbia](https://www.ubc.ca)**, working on **neuroimaging foundation models** at the [Djavad Mowafaghian Centre for Brain Health (DMCBH)](https://centreforbrainhealth.ca). My background spans software engineering, data science, and applied machine learning, with research in computer vision, audio, and health data.
+I'm a PhD student in Neuroscience at the **[University of British Columbia (UBC)](https://www.ubc.ca)**, working on **neuroimaging foundation models** at the [**Djavad Mowafaghian Centre for Brain Health (DMCBH)**](https://centreforbrainhealth.ca). My background spans software engineering, data science, and applied machine learning, with research in computer vision, audio, and health data.
 
 Previously: Master of Data Science (UBC), HBSc Neuroscience with a Computer Science minor (University of Toronto).
 
